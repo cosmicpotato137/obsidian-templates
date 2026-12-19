@@ -1,0 +1,1 @@
+<% tp.user.obsidianLink(await tp.user.findFile()) %>

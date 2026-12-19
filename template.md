@@ -1,0 +1,1 @@
+<% tp.file.move("Templates/untitled_template") %>
