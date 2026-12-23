@@ -14,9 +14,7 @@ Exercise: <% exercise = await tp.system.prompt("New therapy") %>
 
 ## Volume Over Time
 
-```dataviewjs
-eval(await dv.io.load("Scripts/exerciseChart.js"));
-```
+<% tp.user.jsCodeBlock("Scripts/exerciseChart.js") %>
 
 ## Exercise Log
 

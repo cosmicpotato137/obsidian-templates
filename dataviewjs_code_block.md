@@ -1,1 +1,1 @@
-<% tp.user.dvjsCodeBlock(await tp.user.findFile(["js"])) %>
+<% tp.user.jsCodeBlock(await tp.user.findFile(["js"])) %>

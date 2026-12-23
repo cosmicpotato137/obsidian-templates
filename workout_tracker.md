@@ -17,9 +17,7 @@ action Templater: Create workout_log
 
 ## Volume Over Time
 
-```dataviewjs
-eval(await dv.io.load("Scripts/exerciseChart.js"));
-```
+<% tp.user.jsCodeBlock("Scripts/exerciseChart.js") %>
 
 ## Exercise Log
 
